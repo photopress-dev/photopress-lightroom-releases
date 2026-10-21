@@ -12,4 +12,5 @@ The first release, with the features of PhotoPress for Capture One 1.3.3.
 - **Attach new images to a page**, chosen from the site's recent posts and pages.
 - Publishing is refused, before anything is uploaded, if a photo is larger than the site's size limit.
 - Several websites, set up in **File › Plug-in Manager › PhotoPress**. **Test Connection** checks the site, the login, PhotoPress, the account's permissions, and the WordPress features publishing needs.
+- A 14-day trial, then a license key, activated in **File › Plug-in Manager › PhotoPress** on up to two computers.
 - New export settings start as JPEG, quality 85, 2560 px on the long edge, with location metadata removed.

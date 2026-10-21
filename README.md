@@ -48,6 +48,10 @@ Add every site you publish to, each with its own login, and choose one each time
 - **WordPress 6.6** or later, with the **PhotoPress** plugin installed and active
 - A WordPress account that can upload media (Author role or higher), and an **application password** for it
 
+## Trial and license
+
+PhotoPress for Lightroom Classic works for **14 days** from first use. After that, publishing needs a license, which can be activated on two computers. [More](https://github.com/photopress-dev/photopress-lightroom-releases/wiki/License)
+
 ## Install
 
 1. Download the latest `PhotoPress-Lightroom-x.y.z.zip` from [Releases](https://github.com/photopress-dev/photopress-lightroom-releases/releases/latest).
