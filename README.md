@@ -8,7 +8,7 @@ PhotoPress for Lightroom Classic is a Lightroom export and publish service. It w
 
 This repository is where you **download releases**, **read the documentation** and **report problems**. The plugin's source code is not published here.
 
-**[Download the latest release](https://github.com/photopress-dev/photopress-lightroom-releases/releases/latest)** · **[Documentation](https://github.com/photopress-dev/photopress-lightroom-releases/wiki)** · **[Report a problem](https://github.com/photopress-dev/photopress-lightroom-releases/issues/new/choose)**
+**[Download the latest release](https://updates.photopress.io/lightroom/download)** · **[Documentation](https://github.com/photopress-dev/photopress-lightroom-releases/wiki)** · **[Report a problem](https://github.com/photopress-dev/photopress-lightroom-releases/issues/new/choose)**
 
 ## Features
 
@@ -54,7 +54,7 @@ PhotoPress for Lightroom Classic works for **14 days** from first use. After tha
 
 ## Install
 
-1. Download the latest `PhotoPress-Lightroom-x.y.z.zip` from [Releases](https://github.com/photopress-dev/photopress-lightroom-releases/releases/latest).
+1. Download the latest `PhotoPress-Lightroom-x.y.z.zip` from the [latest release](https://updates.photopress.io/lightroom/download).
 2. Unzip it, and move **PhotoPress.lrplugin** to Lightroom's Modules folder: on a Mac, `~/Library/Application Support/Adobe/Lightroom/Modules`.
 3. Restart Lightroom Classic.
 
@@ -66,6 +66,6 @@ Then [set up your website](https://github.com/photopress-dev/photopress-lightroo
 
 - **Documentation:** the [wiki](https://github.com/photopress-dev/photopress-lightroom-releases/wiki), including [Troubleshooting](https://github.com/photopress-dev/photopress-lightroom-releases/wiki/Troubleshooting).
 - **Found a problem?** [Open an issue](https://github.com/photopress-dev/photopress-lightroom-releases/issues/new/choose). The form asks for the details that help most.
-- **What's changed:** the [changelog](CHANGELOG.md) and [Releases](https://github.com/photopress-dev/photopress-lightroom-releases/releases).
+- **What's changed:** the [changelog](CHANGELOG.md) and [Releases](https://updates.photopress.io/lightroom/releases).
 - **Security issues:** please don't post them publicly. See [SECURITY.md](SECURITY.md).
 - **Using Capture One?** See [PhotoPress for Capture One](https://github.com/photopress-dev/photopress-capture-one-releases).
