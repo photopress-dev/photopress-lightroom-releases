@@ -69,3 +69,7 @@ Then [set up your website](https://github.com/photopress-dev/photopress-lightroo
 - **What's changed:** the [changelog](CHANGELOG.md) and [Releases](https://updates.photopress.io/lightroom/releases).
 - **Security issues:** please don't post them publicly. See [SECURITY.md](SECURITY.md).
 - **Using Capture One?** See [PhotoPress for Capture One](https://github.com/photopress-dev/photopress-capture-one-releases).
+
+## Terms
+
+[Terms of Use](https://photopress.io/terms/) · [Privacy Policy](https://photopress.io/privacy/) · [Refund Policy](https://photopress.io/refunds/)
