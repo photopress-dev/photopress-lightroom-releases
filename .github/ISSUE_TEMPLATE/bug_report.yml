@@ -57,7 +57,7 @@ body:
     attributes:
       label: Plugin log
       description: |
-        The plugin's log is `PhotoPress.log` in Lightroom's log folder: on a Mac, `~/Library/Logs/Adobe/Lightroom/LrClassicLogs` (in Finder: Go › Go to Folder…, then paste that). Please paste the lines from around the time of the problem.
+        The plugin's log is `PhotoPress.log` in Lightroom's log folder: on a Mac, `~/Library/Logs/Adobe/Lightroom/LrClassicLogs` (in Finder: Go › Go to Folder…, then paste that); on Windows, `%LOCALAPPDATA%\Adobe\Lightroom\Logs\LrClassicLogs` (paste it into File Explorer's address bar). Please paste the lines from around the time of the problem.
         The log can include your website's address and photo file names. Remove anything you'd rather not share.
       render: text
   - type: textarea
