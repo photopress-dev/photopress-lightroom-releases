@@ -2,6 +2,10 @@
 
 Each version's notes are also on its [release](https://github.com/photopress-dev/photopress-lightroom-releases/releases).
 
+## 1.0.1
+
+- Links from the plugin to photopress.io and to checkout say which plugin and version they came from, and which link was clicked. They carry nothing about you.
+
 ## 1.0.0
 
 The first release.
