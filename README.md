@@ -55,7 +55,7 @@ PhotoPress for Lightroom Classic works for **14 days** from first use. After tha
 ## Install
 
 1. Download the latest `PhotoPress-Lightroom-x.y.z.zip` from the [latest release](https://updates.photopress.io/lightroom/download).
-2. Unzip it, and move **PhotoPress.lrplugin** to Lightroom's Modules folder: on a Mac, `~/Library/Application Support/Adobe/Lightroom/Modules`.
+2. Unzip it, and move **PhotoPress.lrplugin** to Lightroom's Modules folder: on a Mac, `~/Library/Application Support/Adobe/Lightroom/Modules`; on Windows, `%APPDATA%\Adobe\Lightroom\Modules`.
 3. Restart Lightroom Classic.
 
 Or keep **PhotoPress.lrplugin** anywhere you like and add it in **File › Plug-in Manager** with **Add**.
