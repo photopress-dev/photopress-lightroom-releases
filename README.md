@@ -44,7 +44,7 @@ Add every site you publish to, each with its own login, and choose one each time
 
 ## Requirements
 
-- **Lightroom Classic** (tested on macOS)
+- **Lightroom Classic**
 - **WordPress 6.6** or later, with the **PhotoPress** plugin installed and active
 - A WordPress account that can upload media (Author role or higher), and an **application password** for it
 
